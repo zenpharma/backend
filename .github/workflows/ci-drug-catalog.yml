@@ -1,6 +1,6 @@
 name: CI/CD — drug-catalog-service
 
-# Triggers on push to develop / release branches only.
+# Triggers on push to develop branches/ release branches only.
 # Feature branches and PRs → ci-pr-drug-catalog.yml
 # PROD promotion → promote-prod.yml (workflow_dispatch)
 # Note: gitops uses "catalog-service" as the values file name for this service.
@@ -25,7 +25,7 @@ permissions:
   actions: read
 
 env:
-  AWS_REGION: us-east-1
+  AWS_REGION: ap-southeast-2
   ECR_REPOSITORY: drug-catalog-service
   GITOPS_REPO: ${{ vars.GITOPS_REPO }}
   GITOPS_SERVICE_NAME: catalog-service
@@ -39,7 +39,7 @@ jobs:
       service-name: drug-catalog-service
       service-dir: drug-catalog-service
       ecr-repository: drug-catalog-service
-      aws-region: us-east-1
+      aws-region: ap-southeast-2
       needs-database: true
     secrets: inherit
 
