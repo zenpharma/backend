@@ -1,5 +1,7 @@
 name: CI/CD — qc-service
 
+# Triggers on push to develop branches/ release branches only.
+
 on:
   push:
     branches: [develop, 'release/**']
