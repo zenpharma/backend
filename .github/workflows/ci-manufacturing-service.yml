@@ -24,7 +24,7 @@ permissions:
   actions: read
 
 env:
-  AWS_REGION: us-east-1
+  AWS_REGION: ap-southeast-2
   ECR_REPOSITORY: manufacturing-service
   GITOPS_REPO: ${{ vars.GITOPS_REPO }}
 
@@ -37,7 +37,7 @@ jobs:
       service-name: manufacturing-service
       service-dir: manufacturing-service
       ecr-repository: manufacturing-service
-      aws-region: us-east-1
+      aws-region: ap-southeast-2
       needs-database: true
     secrets: inherit
 
