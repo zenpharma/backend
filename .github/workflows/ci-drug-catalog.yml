@@ -1,6 +1,6 @@
 name: CI/CD — drug-catalog-service
 
-# Triggers on push to develop / release branches only.
+# Triggers on push to develop branches/ release branches only.
 # Feature branches and PRs → ci-pr-drug-catalog.yml
 # PROD promotion → promote-prod.yml (workflow_dispatch)
 # Note: gitops uses "catalog-service" as the values file name for this service.
